@@ -1,6 +1,6 @@
 # FGB-IPN
 
-Reference implementation and benchmark datasets for **FGB-IPN** (Dynamic Fuzzy Granular-Ball Spectral-TSK Network with Adaptive Conformal Calibration for High-Dimensional Time-Series Interval Prediction).
+Reference implementation and benchmark datasets for **FGB-IPN: Fuzzy Granular-Ball Network for High-Dimensional Time-Series Interval Prediction**.
 
 ## Repository Structure
 
